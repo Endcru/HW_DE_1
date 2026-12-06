@@ -1,0 +1,26 @@
+4685734e01a6
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=news_etl/run_id=manual__2026-12-06T20:25:32+00:00/task_id=load_stg/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-06T20:25:38.229+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-06T20:25:38.250+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: news_etl.load_stg manual__2026-12-06T20:25:32+00:00 [queued]>
+[2026-12-06T20:25:38.257+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: news_etl.load_stg manual__2026-12-06T20:25:32+00:00 [queued]>
+[2026-12-06T20:25:38.257+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-06T20:25:38.269+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): load_stg> on 2026-12-06 20:25:32+00:00
+[2026-12-06T20:25:38.275+0000] {standard_task_runner.py:72} INFO - Started process 367 to run task
+[2026-12-06T20:25:38.279+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'news_etl', 'load_stg', 'manual__2026-12-06T20:25:32+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/news_etl.py', '--cfg-path', '/tmp/tmp6sox9deg']
+[2026-12-06T20:25:38.282+0000] {standard_task_runner.py:105} INFO - Job 3: Subtask load_stg
+[2026-12-06T20:25:38.346+0000] {task_command.py:467} INFO - Running <TaskInstance: news_etl.load_stg manual__2026-12-06T20:25:32+00:00 [running]> on host 4685734e01a6
+[2026-12-06T20:25:38.456+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='news_etl' AIRFLOW_CTX_TASK_ID='load_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-06T20:25:32+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-06T20:25:32+00:00'
+[2026-12-06T20:25:38.457+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-06T20:25:38.648+0000] {base.py:84} INFO - Retrieving connection 'minio_s3'
+[2026-12-06T20:25:38.648+0000] {connection_wrapper.py:325} INFO - AWS Connection (conn_id='minio_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-12-06T20:25:38.979+0000] {base.py:84} INFO - Retrieving connection 'orders_postgres'
+[2026-12-06T20:25:39.022+0000] {news_etl.py:116} INFO - Stg rows=100 key=news/incoming/news_2023_11.csv
+[2026-12-06T20:25:39.023+0000] {python.py:240} INFO - Done. Returned value was: 100
+[2026-12-06T20:25:39.048+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-06T20:25:39.048+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=news_etl, task_id=load_stg, run_id=manual__2026-12-06T20:25:32+00:00, execution_date=20261206T202532, start_date=20261206T202538, end_date=20261206T202539
+[2026-12-06T20:25:39.134+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-06T20:25:39.162+0000] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-06T20:25:39.168+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
