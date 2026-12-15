@@ -1,0 +1,13 @@
+name: news_analytics
+version: '1.0'
+config-version: 2
+profile: news_analytics
+require-dbt-version: [">=1.9.0", "<1.10.0"]
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+models:
+  news_analytics:
+    +schema: dm
+    +materialized: table
+    +post-hook: "grant usage on schema {{ this.schema }} to bi_reader; grant select on {{ this }} to bi_reader"

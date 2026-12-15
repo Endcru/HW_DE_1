@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: news_daily
+    description: День × тикер. Число новостей и доля строк с текстом/саммари.
+    columns:
+      - name: trade_date
+        data_tests: [not_null]
+      - name: stock_symbol
+        data_tests: [not_null]
+      - name: news_count
+        data_tests: [not_null]
